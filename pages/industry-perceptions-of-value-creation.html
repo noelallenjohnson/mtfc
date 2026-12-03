@@ -5,6 +5,11 @@ title: "Industry Perceptions of Value Creation | Mass Timber Finance & Consumer"
 description: "Interactive results from a survey of 67 experienced mass timber professionals on what they believe customers value, compared with what renters reveal."
 og_title: "Industry Perceptions of Value Creation (MTFC)"
 og_description: "What the supply side of mass timber believes its customers value: an interactive baseline from a survey of 67 industry professionals."
+citation:
+  title: "Industry Perceptions of Value Creation: What mass timber's supply side believes its customers value"
+  authors: ["Johnson, Noel A."]
+  date: "2026/12/03"
+  pdf: "/assets/files/MTFC_Industry_Perceptions_of_Value_Creation_Discussion_Draft_Dec2026_CC-BY-NC-ND.pdf"
 styles: ["/assets/css/ip.css"]
 scripts: ["/assets/js/ip-data.js", "/assets/js/ip.js"]
 ---
@@ -18,9 +23,15 @@ scripts: ["/assets/js/ip-data.js", "/assets/js/ip.js"]
 <h1 class="initiative-title">Industry Perceptions of Value Creation</h1>
 <div class="initiative-status">Status: {{ d.status }}</div>
 <p class="initiative-summary">{{ d.summary }}</p>
-<p class="initiative-meta"><strong>Author(s):</strong> {{ d.byline }}<br><strong>Supporter(s):</strong> {{ d.supporters }}</p>
+<p class="initiative-meta"><strong>Author(s):</strong> {{ d.byline }}<br><strong>Supporter(s):</strong> {{ d.supporters }}<br><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24802011" target="_blank" rel="noopener">10.5281/zenodo.24802011</a><br><strong>Rights:</strong> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>. May be read, shared unchanged and cited with credit; no commercial use or derivative works.</p>
 {% for t in d.why %}<p class="initiative-body-text">{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
 {% endfor %}
+<div class="initiative-links">
+<p class="initiative-links-label">Discussion draft</p>
+<a href="/assets/files/MTFC_Industry_Perceptions_of_Value_Creation_Discussion_Draft_Dec2026_CC-BY-NC-ND.pdf" target="_blank" class="initiative-link-button" rel="noopener">Read the full report →</a>
+<p class="initiative-filenote">PDF · 10 pages · 1.2 MB · Draft for discussion, Dec. 2026. The report records the survey results shown on this page and sets them beside early demand-side research on investors and occupants. Outreach is welcomed via the Contact section of the homepage.</p>
+<p class="initiative-filenote"><strong>Cite as:</strong> Johnson, N. A. (2026). <em>Industry Perceptions of Value Creation: What mass timber’s supply side believes its customers value</em> (Discussion draft, Dec. 2026). Mass Timber Finance &amp; Consumer. <a href="https://doi.org/10.5281/zenodo.24802011" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24802011</a>. Author ORCID: <a href="https://orcid.org/0009-0001-1422-7113" target="_blank" rel="noopener">0009-0001-1422-7113</a>.<br><strong>Licence:</strong> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>. May be shared unchanged, with credit; no commercial use or derivative works.<br><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24802011" target="_blank" rel="noopener">10.5281/zenodo.24802011</a> (this version) · <a href="https://doi.org/10.5281/zenodo.24802010" target="_blank" rel="noopener">10.5281/zenodo.24802010</a> (all versions), registered with Zenodo.</p>
+</div>
 <h2>{{ d.who.heading }}</h2>
 {% if d.who.text and d.who.text != "" %}<p class="initiative-body-text">{{ d.who.text }}</p>{% endif %}
 </div>
