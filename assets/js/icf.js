@@ -102,11 +102,11 @@ function buildRadar(){var w=radarBox.getBoundingClientRect().width;if(!w)return;
 function drawRadar(){if(!rd)return;var g=rd.cg(function(id){return now[id]});g=[rd.g0[0]+(g[0]-rd.g0[0])*3,rd.g0[1]+(g[1]-rd.g0[1])*3];rd.gdot.setAttribute('cx',g[0]);rd.gdot.setAttribute('cy',g[1]);rd.gline.setAttribute('x2',g[0]);rd.gline.setAttribute('y2',g[1]);var far=Math.hypot(g[0]-rd.g0[0],g[1]-rd.g0[1])>7;rd.gdot.style.display=far?'none':'';if(far)rd.gline.setAttribute('marker-end','url(#gar)');else rd.gline.removeAttribute('marker-end');rd.poly.setAttribute('points',ORD.map(function(id,i){return rd.pt(i,now[id]).join(',')}).join(' '));
  ORD.forEach(function(id,i){var p=rd.pt(i,now[id]),v=Math.round(now[id]),d=Math.round(goal[id])-byId[id].level;rd.o[id].dot.setAttribute('cx',p[0]);rd.o[id].dot.setAttribute('cy',p[1]);rd.o[id].lab.textContent=tcase(lvl(v))+' · '+v+(d?' ('+sign(d)+')':'')});
  var at=Math.round(attOf(function(id){return now[id]})),gd=Math.round(attOf(function(id){return goal[id]}))-base;rd.an.textContent=at;rd.ad.textContent=gd?sign(gd)+' vs. baseline of '+base:'baseline';drawInf()}
-/* influence bar: the strongest force is awarded half; the other four share the rest in proportion to their strength */
+/* influence bar: the strongest force is awarded half; each of the other four one-eighth, matching the attractiveness rule */
 var infBox=document.getElementById('c-inf');
 function drawInf(){if(!infBox)return;var fs=D.forces.map(function(f){return {f:f,v:now[f.id]}}).sort(function(a,b){return b.v-a.v}),top=fs[0],rest=fs.slice(1),rs=rest.reduce(function(t,x){return t+x.v},0)||1;
- var h='<p class="inf-cap"><b>Share of influence on attractiveness.</b> The strongest force, <b>'+top.f.full+'</b>, is awarded half; the other four share the rest in proportion to their strength.</p><div class="inf-bar">';
- [{x:top,w:50}].concat(rest.map(function(x){return {x:x,w:50*x.v/rs}})).forEach(function(s,i){h+='<div class="inf-seg'+(i?'':' top')+'" style="width:'+s.w.toFixed(2)+'%;background:'+COL[s.x.f.id]+'"><span>'+s.x.f.name+'</span><small>'+Math.round(s.w)+'%</small></div>'});
+ var h='<p class="inf-cap"><b>Share of influence on attractiveness.</b> The strongest force, <b>'+top.f.full+'</b>, is awarded half; each of the other four counts for one-eighth.</p><div class="inf-bar">';
+ [{x:top,w:50}].concat(rest.map(function(x){return {x:x,w:12.5}})).forEach(function(s,i){h+='<div class="inf-seg'+(i?'':' top')+'" style="width:'+s.w.toFixed(2)+'%;background:'+COL[s.x.f.id]+'"><span>'+s.x.f.name+'</span><small>'+(s.w%1?s.w.toFixed(1):s.w)+'%</small></div>'});
  infBox.innerHTML=h+'</div>'}
 var anim=0;function tick(){var moving=false;ORD.forEach(function(id){var d=goal[id]-now[id];if(Math.abs(d)>.3){now[id]+=d*.14;moving=true}else now[id]=goal[id]});drawRadar();anim=moving?requestAnimationFrame(tick):0}
 window.MTU_RADAR=buildRadar;window.addEventListener('resize',function(){if(radarBox.offsetParent)buildRadar()},{passive:true});
