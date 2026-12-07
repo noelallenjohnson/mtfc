@@ -5,6 +5,11 @@ title: "Firm Financial Fitness — draft tools for public review | Mass Timber F
 description: "Growing companies compete for growth capital. A V1 tool to evaluate and build a firm's finance acumen, including a wayfinding guide across common channels of capital."
 og_title: "Firm Financial Fitness — a training module (MTFC)"
 og_description: "What capital asks in return, six channels of capital, a wayfinding guide and a ten-part self-evaluation built on the core disciplines taught at leading business schools."
+citation:
+  title: "Mass Timber Firm Financial Fitness: Capacity building for firms seeking growth capital"
+  authors: ["Johnson, Noel A."]
+  date: "2026/12/07"
+  pdf: "/assets/files/MTFC_Mass_Timber_Firm_Financial_Fitness_Proposal_for_Discussion_Dec2026_CC-BY-NC-ND.pdf"
 styles: ["/assets/css/fff.css"]
 scripts: ["/assets/js/fff.js"]
 ---
@@ -17,12 +22,19 @@ scripts: ["/assets/js/fff.js"]
 <h1 class="initiative-title">Firm Financial Fitness</h1>
 <div class="initiative-status">Status: {{ d.status }}</div>
 <p class="lede">{{ d.byline }}</p>
-<p class="initiative-meta"><strong>Author:</strong> {{ d.author }}<br><strong>Partners:</strong> {{ d.sponsors_line }}</p>
+<p class="initiative-meta"><strong>Author:</strong> {{ d.author }}<br><strong>Partners:</strong> {{ d.sponsors_line }}<br><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24947110" target="_blank" rel="noopener">10.5281/zenodo.24947110</a><br><strong>Rights:</strong> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>. May be read, shared unchanged and cited with credit; commercial use and adaptation require a license from the author.</p>
 
 <h2>{{ d.why.heading }}</h2>
 {% for t in d.why.text %}<p class="initiative-body-text">{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
 {% endfor %}
 <aside class="note"><p class="k">{{ d.observation.label }}</p><p>{{ d.observation.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></aside>
+<div class="initiative-links" style="margin-top:28px;margin-bottom:8px">
+<p class="initiative-links-label">Proposal for discussion</p>
+<a href="/assets/files/MTFC_Mass_Timber_Firm_Financial_Fitness_Proposal_for_Discussion_Dec2026_CC-BY-NC-ND.pdf" target="_blank" class="initiative-link-button" rel="noopener">Read the full proposal →</a>
+<p class="initiative-filenote">PDF · 12 pages · 1.5 MB · Proposal for discussion, Dec. 2026. Published as <em>Mass Timber Firm Financial Fitness: Capacity building for firms seeking growth capital</em>. The proposal sets out the framework’s academic basis, the tools on this page, two illustrations showing how working capital and long-lived assets can each be funded by debt or by equity, proposed tests, and an appendix describing the method, the one-hour program and the half-day workout. Outreach is welcomed via the Contact section of the homepage.</p>
+<p class="initiative-filenote"><strong>Cite as:</strong> Johnson, N. A. (2026). <em>Mass Timber Firm Financial Fitness: Capacity building for firms seeking growth capital</em> (Proposal for discussion, Dec. 2026). Mass Timber Finance &amp; Consumer. <a href="https://doi.org/10.5281/zenodo.24947110" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24947110</a>. Author ORCID: <a href="https://orcid.org/0009-0001-1422-7113" target="_blank" rel="noopener">0009-0001-1422-7113</a>.<br><strong>License:</strong> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>. May be shared unchanged, with credit; no commercial use or derivative works. All rights not expressly granted are reserved.<br><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24947110" target="_blank" rel="noopener">10.5281/zenodo.24947110</a> (this version) · <a href="https://doi.org/10.5281/zenodo.24947109" target="_blank" rel="noopener">10.5281/zenodo.24947109</a> (all versions), registered with Zenodo.</p>
+</div>
+
 
 <h2>{{ d.exchange.heading }}</h2>
 {% for t in d.exchange.text %}<p class="initiative-body-text">{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
