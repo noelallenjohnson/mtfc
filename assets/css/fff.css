@@ -130,3 +130,9 @@ table.ftbl .ch { display: inline-flex; align-items: center; justify-content: cen
 .way-q li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 .fff p a:not([class]), .fff li a:not([class]), .fff td a:not([class]) { color: rgb(143,106,50); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* illustrations */
+.fff h3.ill-h { font-size: 20px; line-height: 1.35; margin: 34px 0 12px; color: rgb(26,26,24); }
+table.ftbl.ill { min-width: 520px; }
+table.ftbl.ill th[scope=row] { width: 150px; background: rgb(247,246,243); text-transform: none; letter-spacing: 0; font-size: 14px; color: rgb(26,26,24); padding: 13px 14px; border-top: 1px solid rgb(238,235,228); vertical-align: top; }
+table.ftbl.ill tr:first-child th { border-top: 0; }

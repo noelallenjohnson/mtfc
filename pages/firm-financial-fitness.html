@@ -39,6 +39,7 @@ scripts: ["/assets/js/fff.js"]
 <h2>{{ d.exchange.heading }}</h2>
 {% for t in d.exchange.text %}<p class="initiative-body-text">{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
 {% endfor %}
+<aside class="note"><p class="k">{{ d.basis.label }}</p>{% for t in d.basis.text %}<p>{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endfor %}</aside>
 <div class="xchg">
 {% for c in d.exchange.three %}  <div><span class="n">{{ c.label }}</span><b>{{ c.title }}</b><p>{{ c.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></div>
 {% endfor %}</div>
@@ -80,6 +81,16 @@ scripts: ["/assets/js/fff.js"]
 {% for r in d.wayfinding.table %}<tr><td>{{ r.need | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td><td>{{ r.pool | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td><td>{% assign cs = r.channel | split: " " %}{% for c in cs %}<span class="ch">{{ c }}</span> {% endfor %}</td><td>{{ r.give | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td></tr>
 {% endfor %}</tbody></table></div>
 
+<h2>{{ d.illustrations.heading }}</h2>
+{% for t in d.illustrations.text %}<p class="initiative-body-text">{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+{% endfor %}
+{% for it in d.illustrations.items %}<h3 class="ill-h">{{ it.title }}</h3>
+<div class="ftbl-wrap"><table class="ftbl ill"><tbody>
+{% for r in it.rows %}<tr><th scope="row">{{ r[0] }}</th><td>{{ r[1] }}</td></tr>
+{% endfor %}</tbody></table></div>
+<div class="cube-wrap">{% include {{ it.figure }} %}</div>
+<p class="cap-note">{{ it.block | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+{% endfor %}
 <aside class="note"><p class="k">{{ d.sidenote.label }}</p>
 {% for t in d.sidenote.before %}<p>{{ t | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
 {% endfor %}<ul>{% for q in d.sidenote.questions %}<li>{{ q | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}</ul>

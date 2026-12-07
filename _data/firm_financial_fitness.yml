@@ -632,3 +632,33 @@ home_tile:
     Growing companies compete for growth capital. A V1 tool to evaluate and build a firm's finance acumen, including a wayfinding guide across common channels of capital.
   status: >-
     Released for public review
+
+basis:
+  label: "The basis for this framework"
+  text:
+    - >-
+      The author relied on *Analysis for Financial Management* (Higgins, Koski and Mitton, 12th edition, 2019, and earlier editions), which he uses for teaching behavioral finance topics at Lewis & Clark College, and which he used when learning from Professor George Parker while a student at Stanford Graduate School of Business.
+    - >-
+      The basic notion that a person who needs to obtain capital to finance a firm can share only its cash flows, its value and/or its decision-making is central to this framework for capacity building. It is why the tools begin with what capital asks in return, and why the fundamentals ask what the firm is prepared to offer.
+illustrations:
+  heading: "Two illustrations: funding growth by debt or by equity"
+  text:
+    - >-
+      Two illustrations follow a firm that needs growth capital, first for operations and then for long-lived assets. Each shows how the need can be funded by debt or by equity, and where each route sits on the six-channel block. They are not findings or advice on any financing.
+  items:
+    - title: "1. Growing production: more working capital (OpEx)"
+      rows:
+        - ["The need", "Orders are rising. More fiber, adhesive and labor must be paid for before customers pay (advance deposits are not the norm for the substitute, concrete), and so more work in progress sits on the floor and in transit. By its nature, growth in output calls for a larger, standing amount of working capital."]
+        - ["If funded by debt", "Channel 1: a bank line of credit to the firm, sized against receivables and inventory. The firm shares fixed cash flows (interest and repayment) and some decision-making (covenants and regular reporting), and keeps its value. The lender will look to the accounting and data-and-decisions fundamentals: timely statements and a cash forecast; guarantees from ownership are likely with an unprecedented ramp-up."]
+        - ["If funded by equity", "Channel 1: capital from existing owners (do they have the liquidity?) or a new investor (are the owners comfortable with a new voice at the table?). Nothing is repaid on a schedule, which suits a need that does not go away, but the firm shares future cash flows, a part of its value and a say in decisions. The investor will look to strategy, finance and organization and leadership."]
+        - ["What the tools add", "The self-evaluation shows which conversation the firm is ready for today. The capitalization fundamental asks the leaders to decide beforehand which of the three they would sooner share."]
+      figure: "fff-cube-ill1.svg"
+      block: "**On the block.** Both routes sit in the top row, market sources, and the left column, financial assets: cell 1. The line of credit sits toward the back, where providers fund what is proven and predictable. Equity sits further forward, the more so the newer the product or the larger the step against the firm’s history. Depending on the scale of capital being sought, or the relative amount of unprecedented additional working capital, the need can be seen as higher or lower risk."
+    - title: "2. Adding volume or quality: buildings and long-lived equipment (CapEx)"
+      rows:
+        - ["The need", "A new line, a larger building or equipment that improves quality. The outlay is large against the firm’s track record, is spent before it earns, and is repaid over many years. Both the company and its factory are to grow; thus, distinct financial models, reporting and decision-making constructs are required."]
+        - ["If funded by debt", "Channel 2: a term loan, equipment finance or mortgage secured by the asset. The firm shares fixed cash flows over a long term and gives security over the asset and covenants; it keeps the growth in value. The lender will look to operations and finance: how the asset changes throughput and unit cost, and how the loan is repaid in a slow year, and personal guarantees may be asked for."]
+        - ["If funded by equity", "Channel 1 or 2: an investor in the firm, or a partner who owns the building or equipment and leases it back to the firm. The firm shares cash flows and value in the firm or in the asset, and decision-making through board seats or lease terms. Where the item is new to the market, this may be the only market channel open. Interdependencies are top-of-mind as both firm and factory need each other."]
+        - ["What the tools add", "Wayfinding asks how proven the item is and how large it is against the firm’s history, which largely settles whether debt is available. Public or mission-driven channels (3 to 6) may sit alongside either route where jobs or other public benefits follow."]
+      figure: "fff-cube-ill2.svg"
+      block: "**On the block.** The secured loan sits in the top row and the right column, as it is a lower-risk real asset: cell 2, marked D, toward the back. This contrasts with equity (cell 1) where an investor owns part of the firm, and/or in cell 2 where a partner owns the asset; either moves toward the front (higher risk) as the item becomes newer to the firm or to the market. Where jobs or other public benefits follow, cells 4 and 6 may be sourced to contribute alongside, but not without their socio-political obligations, which often manifest as recurring political costs in money and time (contributions, attendance at events) and/or as constraints on decision-making."
