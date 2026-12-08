@@ -1,7 +1,7 @@
 # Rights register
 
 A record of every content element on the site, where it came from and on what terms it is used.
-Status **Draft — to be reviewed with Noel Johnson.** Items marked *to confirm* have not yet been verified.
+Status **Draft — to be reviewed with Noel Johnson.** Items marked *to confirm* have not yet been verified. Last updated Dec. 7 2026.
 
 Owner of record for the platform: **Old i, LLC** (the MTFC brand is distinct from the Conrad brand).
 
@@ -25,7 +25,7 @@ Owner of record for the platform: **Old i, LLC** (the MTFC brand is distinct fro
 
 | Industry Perceptions of Value Creation (surveys, Aug. 2025 and Aug. 2026) | Noel Johnson, Conrad / Old i, LLC; distribution facilitated by Mass Timber Group at its Summit | Aggregate counts only (`assets/js/ip-data.js`, `_data/industry_perceptions.yml`). Raw exports, names, emails and individual replies are not in this repository | Respondents were promised that only aggregate findings would be published |
 
-| Mass Timber Economic Taxonomy (proposal, Nov. 2026) | Noel Johnson, Conrad / Old i, LLC | `pages/mass-timber-economic-taxonomy.html`, `_data/taxonomy.yml`, `assets/js/tx.js` | Author's own; search / experience / credence classes cited to Nelson (1970, 1974) and Darby & Karni (1973) |
+| Mass Timber Economic Taxonomy (proposal for discussion, Dec. 2026; DOI 10.5281/zenodo.24841886) | Noel Johnson, Conrad / Old i, LLC | `pages/mass-timber-economic-taxonomy.html`, `_data/taxonomy.yml`, `assets/js/tx.js` | Author's own; search / experience / credence classes cited to Nelson (1970, 1974) and Darby & Karni (1973) |
 
 ## 2a. Earlier work prepared for the Pacific Northwest Mass Timber Tech Hub
 
@@ -42,7 +42,9 @@ Under a Personal Services Contract with Oregon State University (TallWood Design
 
 *Closed, Nov. 25 2026 (author's direction):* no Tech Hub acknowledgement is needed. The author confirms that the work product delivered to, and purchased by, the Tech Hub is the Capital Access questions document held by the Tech Hub (not posted here), and that it is different from the Listening to Institutional Investors report published and registered by MTFC.
 
-**Licence for MTFC reports registered with a DOI:** CC BY-NC-ND 4.0 (share unchanged with credit; no commercial use; no derivatives). Listening to Institutional Investors carries this licence from Nov. 25 2026.
+**Licence for MTFC reports registered with a DOI:** CC BY-NC-ND 4.0 (share unchanged with credit; no commercial use; no derivatives). Listening to Institutional Investors carries this licence from Nov. 25 2026. The three proposals registered in December 2026 (Economic Taxonomy, Industry Structure, Firm Financial Fitness) each carry an appendix describing the method and the website tool, with a scope-of-rights statement; commercial use and adaptation require a licence from the author.
+
+**Copyright registration (author's direction, Dec. 4 2026):** US copyright registration is deferred until all site content and DOIs are complete.
 
 **DOI register (Zenodo, under the author's ORCID 0009-0001-1422-7113):**
 
@@ -52,12 +54,16 @@ Under a Personal Services Contract with Oregon State University (TallWood Design
 | Market Rate Development Risk Mitigation Method: Mass Timber Cashflow Assurance Mechanism (methods note v1.0) | 10.5281/zenodo.24545417 | 10.5281/zenodo.24545416 | Nov. 25 2026 |
 | Mass Timber Business Case Series (V1.0, authors' edition; Johnson & Lorda, 2022) | 10.5281/zenodo.24567622 | 10.5281/zenodo.24567621 | Nov. 26 2026 |
 | Mass Timber Business Case Series, V2.0: Review and Update (First edition; Johnson, 2026) | 10.5281/zenodo.24664724 | 10.5281/zenodo.24664723 | Dec. 1 2026 |
+| Industry Perceptions of Value Creation: What mass timber's supply side believes its customers value (discussion draft, Dec. 2026) | 10.5281/zenodo.24802011 | 10.5281/zenodo.24802010 | Dec. 3 2026 |
+| Mass Timber Economic Taxonomy: A proposal for communicating mass timber's value, by attribute (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24841886 | 10.5281/zenodo.24841885 | Dec. 4 2026 |
+| Mass Timber Industry Structure: Mapping forces, value capture & profitability (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24849443 | 10.5281/zenodo.24849442 | Dec. 4 2026 |
+| Mass Timber Firm Financial Fitness: Capacity building for firms seeking growth capital (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24947110 | 10.5281/zenodo.24947109 | Dec. 7 2026 |
 
 | MTFC work | File |
 |---|---|
-| Industry Structure (framework, baseline, scenarios, animation) | `pages/industry-structure.html`, `assets/js/icf*.js` |
+| Industry Structure (framework, baseline, scenarios, animation); proposal registered Dec. 4 2026, DOI 10.5281/zenodo.24849443. Scenarios are a work in progress and not part of the registered proposal | `pages/industry-structure.html`, `assets/js/icf*.js`, `assets/files/MTFC_Mass_Timber_Industry_Structure_Proposal_for_Discussion_Dec2026_CC-BY-NC-ND.pdf` |
 | Listening to Institutional Investors (discussion draft, Nov. 20 2026) | `assets/files/MTFC_Listening_to_Institutional_Investors_Discussion_Draft_Nov2026_web.pdf` |
-| Firm Financial Fitness (one-hour module, exchange framing, six channels, wayfinding, self-evaluation rubric) | `pages/firm-financial-fitness.html`, `assets/js/fff.js`, `assets/css/fff.css` |
+| Firm Financial Fitness (one-hour module, exchange framing, six channels, wayfinding, self-evaluation rubric, half-day workout, two debt/equity illustrations); proposal registered Dec. 7 2026 as *Mass Timber Firm Financial Fitness*, DOI 10.5281/zenodo.24947110 | `pages/firm-financial-fitness.html`, `assets/js/fff.js`, `assets/css/fff.css`, `_includes/fff-cube*.svg`, `assets/files/MTFC_Mass_Timber_Firm_Financial_Fitness_Proposal_for_Discussion_Dec2026_CC-BY-NC-ND.pdf` |
 | Market Rate Development Risk Mitigation Method, with its Mass Timber Cashflow Assurance Mechanism (NOI assurance concept, simulator and charts). No client; idea, intellectual property and all commercialization rights retained by Old i, LLC / Conrad (author's statement, Nov. 24 2026) | `pages/market-rate-development-risk-mitigation-method.html`, `assets/js/nam.js`, `assets/css/nam.css`, `_data/noi_assurance.yml` |
 
 ## 3. Third-party material
@@ -65,18 +71,18 @@ Under a Personal Services Contract with Oregon State University (TallWood Design
 | Element | File | Source / owner | Terms |
 |---|---|---|---|
 | Porter's Five Forces base framework | Industry Structure page | Michael E. Porter (1979); diagram per Institute for Strategy and Competitiveness, Harvard Business School | Base diagram CC0 / public domain; redrawn, not reproduced |
-| Hero image (timber interior) | `assets/img/hero-timber-interior.jpg` | AI-generated image | *to confirm tool and terms* |
-| Home tile images | `assets/img/tile-*.{avif,jpg,webp}` | *to confirm* (Webflow template stock, project photography, author diagrams) | *to confirm* |
+| Hero image (timber interior) | `assets/img/hero-timber-interior.jpg` | AI-generated image | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026). *Generating tool not recorded* |
+| Home tile images | `assets/img/tile-*.{avif,jpg,webp}` | Project photography and author diagrams | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
 | Construction photographs (home page fillers) | `assets/img/photo-timber-*.jpg` | Photographs by Noel Johnson, who owns the rights (confirmed Nov. 24 2026) | Author's own; used with permission |
 | Wilson Forest Park Homes interior photographs (living room in use on the home page; bedroom kept for later use) | `assets/img/photo-wood-ceiling-living.jpg`, `assets/img/tile-wood-bedroom.jpg` | Photographs of Noel Johnson's own project, owned by Royal Oak Homes, LLC, which gives full permission for their use (confirmed Nov. 24 2026) | Used with owner's permission |
-| Ascent MKE | `assets/img/illus-ascent-mke.jpg` | *to confirm photographer / owner* | *to confirm* |
-| HAUT Amsterdam | `assets/img/illus-haut-amsterdam.jpg` | *to confirm* | *to confirm* |
-| International House Sydney | `assets/img/illus-international-house.jpg` | *to confirm* | *to confirm* |
-| Mjøstårnet | `assets/img/illus-mjostarnet.jpg` | *to confirm* | *to confirm* |
-| Richmond Olympic Oval | `assets/img/illus-richmond.jpg` | *to confirm* | *to confirm* |
-| Sara Kulturhus | `assets/img/illus-sara-kulturhus.jpg` | *to confirm* | *to confirm* |
-| Seoul National University building | `assets/img/illus-seoul-national-university.jpg` | *to confirm* | *to confirm* |
-| Yusuhara Wooden Bridge Museum | `assets/img/illus-yusuhara-bridge-museum.jpg` | *to confirm* | *to confirm* |
+| Ascent MKE | `assets/img/illus-ascent-mke.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| HAUT Amsterdam | `assets/img/illus-haut-amsterdam.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| International House Sydney | `assets/img/illus-international-house.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Mjøstårnet | `assets/img/illus-mjostarnet.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Richmond Olympic Oval | `assets/img/illus-richmond.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Sara Kulturhus | `assets/img/illus-sara-kulturhus.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Seoul National University building | `assets/img/illus-seoul-national-university.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Yusuhara Wooden Bridge Museum | `assets/img/illus-yusuhara-bridge-museum.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
 | Inter typeface | loaded from Google Fonts | The Inter Project Authors | SIL Open Font License 1.1 |
 
 ## 4. Names and links
