@@ -1,7 +1,7 @@
 # Rights register
 
 A record of every content element on the site, where it came from and on what terms it is used.
-Status **Draft — to be reviewed with Noel Johnson.** Items marked *to confirm* have not yet been verified. Last updated Dec. 7 2026.
+Status **Draft — to be reviewed with Noel Johnson.** Items marked *to confirm* have not yet been verified. Last updated Dec. 8 2026.
 
 Owner of record for the platform: **Old i, LLC** (the MTFC brand is distinct from the Conrad brand).
 
@@ -75,12 +75,12 @@ Under a Personal Services Contract with Oregon State University (TallWood Design
 | Home tile images | `assets/img/tile-*.{avif,jpg,webp}` | Project photography and author diagrams | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
 | Construction photographs (home page fillers) | `assets/img/photo-timber-*.jpg` | Photographs by Noel Johnson, who owns the rights (confirmed Nov. 24 2026) | Author's own; used with permission |
 | Wilson Forest Park Homes interior photographs (living room in use on the home page; bedroom kept for later use) | `assets/img/photo-wood-ceiling-living.jpg`, `assets/img/tile-wood-bedroom.jpg` | Photographs of Noel Johnson's own project, owned by Royal Oak Homes, LLC, which gives full permission for their use (confirmed Nov. 24 2026) | Used with owner's permission |
-| Ascent MKE | `assets/img/illus-ascent-mke.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
-| HAUT Amsterdam | `assets/img/illus-haut-amsterdam.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Ascent MKE | `assets/img/illus-ascent-mke.jpg` | Photographer not identified | Sourced from the internet; photographer and rights holder not identified (author's statement, Dec. 8 2026). An attribution note on the Illustrations page invites rights holders to be credited, or to have the image replaced or removed. *To do: identify and credit, obtain permission, or replace with a licensed image* |
+| HAUT Amsterdam | `assets/img/illus-haut-amsterdam.jpg` | Photographer not identified | Sourced from the internet; photographer and rights holder not identified (author's statement, Dec. 8 2026). An attribution note on the Illustrations page invites rights holders to be credited, or to have the image replaced or removed. *To do: identify and credit, obtain permission, or replace with a licensed image* |
 | International House Sydney | `assets/img/illus-international-house.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
-| Mjøstårnet | `assets/img/illus-mjostarnet.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Mjøstårnet | `assets/img/illus-mjostarnet.jpg` | Photographer not identified | Sourced from the internet; photographer and rights holder not identified (author's statement, Dec. 8 2026). An attribution note on the Illustrations page invites rights holders to be credited, or to have the image replaced or removed. *To do: identify and credit, obtain permission, or replace with a licensed image* |
 | Richmond Olympic Oval | `assets/img/illus-richmond.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
-| Sara Kulturhus | `assets/img/illus-sara-kulturhus.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
+| Sara Kulturhus | `assets/img/illus-sara-kulturhus.jpg` | Photographer not identified | Sourced from the internet; photographer and rights holder not identified (author's statement, Dec. 8 2026). An attribution note on the Illustrations page invites rights holders to be credited, or to have the image replaced or removed. *To do: identify and credit, obtain permission, or replace with a licensed image* |
 | Seoul National University building | `assets/img/illus-seoul-national-university.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
 | Yusuhara Wooden Bridge Museum | `assets/img/illus-yusuhara-bridge-museum.jpg` | Photographer not recorded | Used by permission of Old i, LLC and/or the project-specific entity associated with the development (author's statement, Dec. 7 2026) |
 | Inter typeface | loaded from Google Fonts | The Inter Project Authors | SIL Open Font License 1.1 |
