@@ -26,7 +26,14 @@
 {%- endfor %}
 <meta name="citation_publication_date" content="{{ page.citation.date }}">
 <meta name="citation_technical_report_institution" content="{{ site.title | escape }}">
+{%- if page.citation.pdf_url %}
+<meta name="citation_pdf_url" content="{{ page.citation.pdf_url }}">
+{%- else %}
 <meta name="citation_pdf_url" content="{{ site.url }}{{ page.citation.pdf }}">
+{%- endif %}
+{%- if page.citation.doi %}
+<meta name="citation_doi" content="{{ page.citation.doi }}">
+{%- endif %}
 {%- endif %}
 <link rel="icon" type="image/png" sizes="32x32" href="{{ "/assets/img/favicon-32.png" | relative_url }}" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ "/assets/img/favicon-32-dark.png" | relative_url }}" media="(prefers-color-scheme: dark)">
