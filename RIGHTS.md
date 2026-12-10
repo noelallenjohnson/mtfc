@@ -60,6 +60,7 @@ Under a Personal Services Contract with Oregon State University (TallWood Design
 | Mass Timber Economic Taxonomy: A proposal for communicating mass timber's value, by attribute (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24841886 | 10.5281/zenodo.24841885 | Dec. 4 2026 |
 | Mass Timber Industry Structure: Mapping forces, value capture & profitability (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24849443 | 10.5281/zenodo.24849442 | Dec. 4 2026 |
 | Mass Timber Firm Financial Fitness: Capacity building for firms seeking growth capital (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24947110 | 10.5281/zenodo.24947109 | Dec. 7 2026 |
+| Mass Timber's Focus: What topics & expertise are on stage, and what's missing (discussion draft, Dec. 2026) | 10.5281/zenodo.25069797 | 10.5281/zenodo.25069796 | Dec. 10 2026 |
 
 | MTFC work | File |
 |---|---|
