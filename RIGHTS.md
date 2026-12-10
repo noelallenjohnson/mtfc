@@ -19,7 +19,7 @@ Owner of record for the platform: **Old i, LLC** (the MTFC brand is distinct fro
 
 | Work | Authors | File | Terms |
 |---|---|---|---|
-| Underwriting Mass Timber Apartments (working paper, Nov 2026) | Noel A. Johnson, Justin Angle, Talia Esarey | `assets/files/MTFC_Underwriting_Mass_Timber_Rentals_Working_Paper_Nov2026.pdf` | *to confirm: publication licence from authors* |
+| Underwriting Mass Timber Apartments: Value Creation and Mass Timber Renters (working paper, Dec. 2026) | Noel A. Johnson, Justin Angle, Talia Esarey | `assets/files/MTFC_Underwriting_Mass_Timber_Apartments_Working_Paper_Dec2026.pdf` | CC BY-NC-ND 4.0, as stated in the paper; © 2026 Conrad / Old i, LLC |
 
 | Mass Timber Business Case Studies (V1.0, 2022; V2.0 underway) | Conrad / Old i, LLC | Not hosted here; V1.0 linked at woodworks.org | Content authored by Conrad (Old i, LLC); licensed for presentation by WoodWorks and/or ThinkWood |
 
@@ -61,6 +61,7 @@ Under a Personal Services Contract with Oregon State University (TallWood Design
 | Mass Timber Industry Structure: Mapping forces, value capture & profitability (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24849443 | 10.5281/zenodo.24849442 | Dec. 4 2026 |
 | Mass Timber Firm Financial Fitness: Capacity building for firms seeking growth capital (proposal for discussion, Dec. 2026) | 10.5281/zenodo.24947110 | 10.5281/zenodo.24947109 | Dec. 7 2026 |
 | Mass Timber's Focus: What topics & expertise are on stage, and what's missing (discussion draft, Dec. 2026) | 10.5281/zenodo.25069797 | 10.5281/zenodo.25069796 | Dec. 10 2026 |
+| Underwriting Mass Timber Apartments: Value Creation and Mass Timber Renters (working paper, Dec. 2026; Johnson, Angle & Esarey) | 10.5281/zenodo.25070939 | 10.5281/zenodo.25070938 | Dec. 10 2026 |
 
 | MTFC work | File |
 |---|---|
