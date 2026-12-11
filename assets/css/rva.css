@@ -93,3 +93,15 @@
 
 .rva-mini { margin-top: 8px; font-size: 13.5px; }
 .rva-mini th, .rva-mini td { padding: 6px 10px; }
+
+.rva-page.rva-view-r [data-view="u"], .rva-page.rva-view-u [data-view="r"] { display: none !important; }
+.rva-viewbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 26px 0 0; padding: 14px 16px; background: rgb(247,246,243); border-radius: 12px; }
+.rva-viewbar span { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgb(143,106,50); margin-right: 6px; }
+.rva-viewbar button { font: inherit; font-size: 14px; font-weight: 600; color: rgb(68,68,68); background: #fff; border: 1px solid rgb(227,224,216); border-radius: 999px; padding: 7px 16px; cursor: pointer; }
+.rva-viewbar button[aria-pressed=true] { background: rgb(26,26,24); border-color: rgb(26,26,24); color: #fff; }
+.rva-viewbar p { flex-basis: 100%; margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: rgb(107,107,102); }
+#rva { margin-top: 16px; }
+.rva-verdict { margin: 8px 0 6px !important; font-size: 14px; line-height: 1.55; color: rgb(26,26,24); }
+.rva-qs { padding-left: 22px; }
+.rva-qs li { font-size: 16px; line-height: 1.7; color: rgb(51,51,51); margin-bottom: 10px; }
+.rva-disclaimer { font-size: 12.5px; line-height: 1.6; color: rgb(107,107,102); border-top: 1px solid rgb(226,222,214); margin-top: 32px; padding-top: 18px; }
