@@ -123,3 +123,12 @@
 .rva-out, .rva-card { min-width: 0; }
 #rva-fr .rva-table th[scope=row] { white-space: nowrap; }
 #rva-fr .rva-table thead th { vertical-align: bottom; }
+.rva-table tr.rva-base th, .rva-table tr.rva-base td { background: rgb(247,246,243); }
+#rva-rb .rva-table th[scope=row] { font-weight: 400; }
+@media (max-width: 640px) { #rva-rb { overflow-x: auto; } #rva-rb .rva-table { min-width: 520px; } }
+.rva-btns { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.rva-hollow { background: #fff !important; border: 2px solid rgb(107,107,102); box-sizing: border-box; border-radius: 50% !important; }
+.rva-legend { flex-wrap: wrap; }
+.rva-legend-r { margin-left: auto; color: rgb(107,107,102); font-size: 12px; }
+@media (max-width: 640px) { #rva-cmp { overflow-x: auto; } #rva-cmp svg { min-width: 560px; } }
+#rva-rb .rva-table td { white-space: nowrap; }
