@@ -105,3 +105,11 @@
 .rva-qs { padding-left: 22px; }
 .rva-qs li { font-size: 16px; line-height: 1.7; color: rgb(51,51,51); margin-bottom: 10px; }
 .rva-disclaimer { font-size: 12.5px; line-height: 1.6; color: rgb(107,107,102); border-top: 1px solid rgb(226,222,214); margin-top: 32px; padding-top: 18px; }
+
+.rva-qa { padding: 4px 0 16px; }
+.rva-qa + .rva-qa { border-top: 1px solid #45433e; padding-top: 18px; }
+.rva-q { margin: 0 0 8px; font-size: 16px; font-weight: 600; color: #f7f6f3; }
+.rva-qa b { display: block; font-size: 38px; line-height: 1.1; color: #fff; font-variant-numeric: tabular-nums; }
+.rva-qa em { display: block; font-style: normal; font-size: 14px; line-height: 1.55; color: #d9d6cf; margin-top: 10px; max-width: 60ch; }
+.rva-lead-n strong { color: #d9d6cf; }
+@media (max-width: 640px) { .rva-qa b { font-size: 28px; } }
