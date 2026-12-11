@@ -113,3 +113,13 @@
 .rva-qa em { display: block; font-style: normal; font-size: 14px; line-height: 1.55; color: #d9d6cf; margin-top: 10px; max-width: 60ch; }
 .rva-lead-n strong { color: #d9d6cf; }
 @media (max-width: 640px) { .rva-qa b { font-size: 28px; } }
+
+.rva-table thead tr:first-child th[colspan] { text-align: center; border-bottom: 0; padding-bottom: 0; color: rgb(26,26,24); }
+#rva-fr .rva-table { font-size: 13px; }
+#rva-fr .rva-table td, #rva-fr .rva-table th { padding: 6px 8px; }
+.rva-page ul.plain ul { margin: 8px 0; padding-left: 20px; }
+.rva-page ul.plain ul li { margin-bottom: 4px; }
+@media (max-width: 640px) { #rva-fr { overflow-x: auto; } #rva-fr .rva-table { min-width: 560px; } }
+.rva-out, .rva-card { min-width: 0; }
+#rva-fr .rva-table th[scope=row] { white-space: nowrap; }
+#rva-fr .rva-table thead th { vertical-align: bottom; }
