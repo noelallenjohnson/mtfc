@@ -132,3 +132,14 @@
 .rva-legend-r { margin-left: auto; color: rgb(107,107,102); font-size: 12px; }
 @media (max-width: 640px) { #rva-cmp { overflow-x: auto; } #rva-cmp svg { min-width: 560px; } }
 #rva-rb .rva-table td { white-space: nowrap; }
+
+.rva-qa b.rva-pc { font-size: 24px; margin-top: 6px; color: rgb(232,200,150); }
+.rva-qa b.rva-pc small { font-size: 14px; font-weight: 500; color: #b9b6ae; }
+.rva-scale { display: block; width: 100%; max-width: 640px; height: auto; margin: 14px 0 2px; }
+.rva-sx { font-size: 11.5px; fill: #b9b6ae; font-family: inherit; }
+.rva-qa em strong { color: #fff; font-weight: 600; }
+.rva-qa em.rva-heldline { color: #b9b6ae; border-left: 2px dashed #6b6963; padding-left: 10px; }
+.rva-holdbar { margin: 12px 0 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.rva-btn-d { background: transparent; color: #f7f6f3; border-color: #6b6963; }
+.rva-lead-n.rva-read { font-size: 14px; color: #d9d6cf; border-top: 1px solid #45433e; padding-top: 14px; }
+.rva-lead-n.rva-read strong { color: #fff; }
