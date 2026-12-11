@@ -1,0 +1,80 @@
+/* Resilience Value Adjustment page */
+.rva-page { max-width: 1100px; }
+.rva-page .narrow { max-width: 800px; }
+.rva-draft { background: rgb(247,246,243); border-left: 4px solid rgb(166,124,61); border-radius: 6px; padding: 14px 18px; font-size: 15px; line-height: 1.6; color: rgb(51,51,51); margin: 0 0 28px; }
+.rva-steps { counter-reset: st; list-style: none; margin: 20px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.rva-steps li { counter-increment: st; background: rgb(247,246,243); border-radius: 12px; padding: 16px 16px 14px; font-size: 14.5px; line-height: 1.5; color: rgb(51,51,51); }
+.rva-steps li::before { content: counter(st); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: rgb(166,124,61); color: #fff; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+#rva { margin: 26px 0 10px; display: grid; grid-template-columns: 320px 1fr; gap: 26px; align-items: start; }
+#rva.is-busy .rva-out { opacity: .55; transition: opacity .15s; }
+.rva-controls { position: sticky; top: 84px; background: rgb(247,246,243); border-radius: 14px; padding: 18px 18px 14px; max-height: calc(100vh - 100px); overflow-y: auto; }
+.rva-g { border: 0; margin: 0 0 14px; padding: 0; min-width: 0; }
+.rva-g legend, .rva-adv summary { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgb(143,106,50); padding: 0; margin-bottom: 8px; }
+.rva-adv summary { cursor: pointer; margin-bottom: 10px; }
+.rva-adv { margin-bottom: 12px; }
+.rva-l { display: block; font-size: 13.5px; font-weight: 400; color: rgb(51,51,51); margin: 0 0 5px; }
+.rva-controls select, .rva-controls input[type=number] { width: 100%; font: inherit; font-size: 14px; padding: 7px 8px; border: 1px solid rgb(227,224,216); border-radius: 6px; background: #fff; margin-bottom: 12px; }
+.rva-s { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: baseline; margin-bottom: 10px; font-weight: 400; }
+.rva-sl { font-size: 13.5px; line-height: 1.35; color: rgb(51,51,51); }
+.rva-s output { font-size: 13.5px; font-weight: 700; color: rgb(26,26,24); font-variant-numeric: tabular-nums; }
+.rva-s input[type=range] { grid-column: 1 / -1; width: 100%; accent-color: rgb(166,124,61); margin: 2px 0 0; }
+.rva-seg { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.rva-seg button { font: inherit; font-size: 13px; font-weight: 600; color: rgb(68,68,68); background: #fff; border: 1px solid rgb(227,224,216); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+.rva-seg button[aria-pressed=true] { background: rgb(166,124,61); border-color: rgb(166,124,61); color: #fff; }
+.rva-reset, .rva-btn { font: inherit; font-size: 13px; font-weight: 600; color: rgb(68,68,68); background: #fff; border: 1px solid rgb(227,224,216); border-radius: 6px; padding: 7px 12px; cursor: pointer; }
+.rva-fine { font-size: 12.5px; line-height: 1.55; color: rgb(107,107,102); margin: 6px 0 10px; }
+.rva-lead { background: rgb(26,26,24); color: #f7f6f3; border-radius: 14px; padding: 22px 24px 16px; margin-bottom: 18px; }
+.rva-lead-h { margin: 0 0 14px; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: rgb(201,154,92); }
+.rva-lead-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.rva-lead-top > div + div { border-left: 1px solid #45433e; padding-left: 20px; }
+.rva-lead-top span { display: block; font-size: 13px; color: #d9d6cf; margin-bottom: 6px; }
+.rva-lead-top b { display: block; font-size: 34px; line-height: 1.1; color: #fff; font-variant-numeric: tabular-nums; }
+.rva-lead-top b small { font-size: 15px; font-weight: 500; color: #b9b6ae; }
+.rva-lead-n { margin: 16px 0 0; font-size: 13px; line-height: 1.55; color: #b9b6ae; }
+.rva-card { border: 1px solid rgb(227,224,216); border-radius: 12px; background: #fff; padding: 16px 16px 10px; margin-bottom: 18px; position: relative; }
+.rva-card h3 { font-size: 16px; font-weight: 600; margin: 0 0 4px; color: rgb(26,26,24); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rva-card > p { margin: 2px 0 10px; font-size: 14px; line-height: 1.55; color: rgb(51,51,51); }
+.rva-card svg { display: block; width: 100%; height: auto; }
+.rva-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.rva-table th, .rva-table td { padding: 8px 10px; border-bottom: 1px solid rgb(236,233,226); text-align: right; vertical-align: top; }
+.rva-table thead th { font-size: 12px; font-weight: 700; color: rgb(107,107,102); text-transform: none; }
+.rva-table th:first-child { text-align: left; font-weight: 600; color: rgb(26,26,24); }
+.rva-table td small { display: block; font-size: 12px; color: rgb(107,107,102); }
+.rva-table td small.rva-in { display: inline; }
+.rva-table th i, .rva-legend i, .rva-tip i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 7px; }
+.rva-table tr.rva-ref th, .rva-table tr.rva-ref td { color: rgb(107,107,102); font-weight: 400; font-style: italic; }
+.rva-legend { display: flex; gap: 18px; font-size: 13px; color: rgb(51,51,51); margin: 4px 0 6px; }
+.rva-grid { stroke: rgb(236,233,226); stroke-width: 1; }
+.rva-ax { font-size: 11.5px; fill: rgb(107,107,102); font-family: inherit; }
+.rva-cross { stroke: rgb(107,107,102); stroke-width: 1; stroke-dasharray: 3 3; }
+.rva-tip { position: absolute; background: rgb(26,26,24); color: #fff; font-size: 12.5px; line-height: 1.5; border-radius: 8px; padding: 8px 10px; pointer-events: none; width: 220px; z-index: 2; }
+.rva-tip b, .rva-tip span { display: block; }
+.rva-page ul.plain { padding-left: 20px; }
+.rva-page ul.plain li { font-size: 16px; line-height: 1.7; color: rgb(51,51,51); margin-bottom: 8px; }
+@media (max-width: 1000px) {
+  #rva { grid-template-columns: 1fr; }
+  .rva-controls { position: static; max-height: none; }
+  .rva-steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .rva-lead-top { grid-template-columns: 1fr; gap: 14px; }
+  .rva-lead-top > div + div { border-left: 0; padding-left: 0; border-top: 1px solid #45433e; padding-top: 14px; }
+  .rva-steps { grid-template-columns: 1fr; }
+  .rva-table { font-size: 13px; }
+}
+.rva-gate { border-top: 1px solid rgb(226,222,214); margin-top: 36px; padding-top: 24px; }
+.rva-gate label { font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: rgb(136,136,136); margin-bottom: 10px; }
+.rva-gate div { display: flex; gap: 10px; flex-wrap: wrap; }
+.rva-gate input { font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid rgb(227,224,216); border-radius: 6px; min-width: 240px; }
+.rva-gate button { font: inherit; font-size: 15px; font-weight: 600; color: #fff; background: rgb(166,124,61); border-radius: 6px; padding: 10px 20px; cursor: pointer; }
+.rva-gate p { font-size: 13.5px; color: rgb(107,107,102); margin-top: 10px; }
+
+.rva-find div { display: flex; gap: 6px; margin-bottom: 6px; }
+.rva-find input { flex: 1; min-width: 0; font: inherit; font-size: 14px; padding: 7px 8px; border: 1px solid rgb(227,224,216); border-radius: 6px; background: #fff; }
+.rva-find button { font: inherit; font-size: 13px; font-weight: 600; color: #fff; background: rgb(166,124,61); border-radius: 6px; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+.rva-status:empty { display: none; }
+.rva-status.is-bad { color: rgb(150,60,40); }
+.rva-facts { margin: 4px 0 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+.rva-facts dt { font-size: 12px; font-weight: 700; color: rgb(107,107,102); }
+.rva-facts dd { margin: 0; font-size: 14px; color: rgb(26,26,24); }
+@media (max-width: 640px) { .rva-facts { grid-template-columns: 1fr; } }
